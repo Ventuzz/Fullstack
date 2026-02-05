@@ -1,0 +1,71 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container { 
+    background: white; 
+    padding: 2rem; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+    width: 90%; 
+    max-width: 450px; 
+}
+
+h2 { text-align: center; color: #4a4a4a; margin-top: 0; }
+
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+
+input { 
+    flex: 1; 
+    padding: 12px; 
+    border: 2px solid #e0e0e0; 
+    border-radius: 8px; 
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus { border-color: #764ba2; }
+
+button#add-btn { 
+    padding: 10px 20px; 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button#add-btn:hover { background-color: #218838; }
+
+ul { list-style: none; padding: 0; }
+
+li { 
+    background: #f9f9f9; 
+    margin-bottom: 10px;
+    padding: 12px; 
+    border-radius: 8px;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+li:hover { transform: scale(1.02); }
+
+.task-text { flex: 1; cursor: pointer; color: #333; }
+
+.completed { text-decoration: line-through; color: #bbb; }
+
+.actions button { margin-left: 5px; padding: 6px 10px; cursor: pointer; border: none; border-radius: 5px; }
+
+.edit-btn { background-color: #ffc107; color: #333; }
+
+.delete-btn { background-color: #dc3545; color: white; }
